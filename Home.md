@@ -8,16 +8,16 @@ truth, and the reviewer's notes never leave the machine.
 
 ## Start here
 
-| Page                                      | When to read                                                              |
-| ----------------------------------------- | ------------------------------------------------------------------------- |
-| [Getting Started](Getting-Started)     | First install, zero to your first browser review in five minutes.         |
-| [Commands](Commands)                   | Deep reference for `/speckit.axi.review` and the review server it drives. |
-| [Workflow](Workflow)                   | How a review flows: feature resolution, the annotate and apply loop.      |
-| [Examples](Examples)                   | A worked review session: a queue of notes and the edits it produces.      |
-| [Annotation Format](Annotation-Format) | The TOON queue the reviewer sends and how each field maps to an edit.     |
-| [Troubleshooting](Troubleshooting)     | Server, browser, port, and offline issues, with their fixes.              |
-| [FAQ](FAQ)                             | Conceptual questions and design rationale.                                |
-| [Architecture](Architecture)           | How the command and the local review server work when you run them.       |
+| Page                                      | When to read                                                               |
+| ----------------------------------------- | -------------------------------------------------------------------------- |
+| [Getting Started](Getting-Started)     | First install, zero to your first browser review in five minutes.          |
+| [Commands](Commands)                   | Deep reference for `/speckit.axi.review` and the review server it drives.  |
+| [Workflow](Workflow)                   | How a review flows: feature resolution, the annotate and apply loop.       |
+| [Examples](Examples)                   | A worked review session: a queue of notes and the edits it produces.       |
+| [Annotation Format](Annotation-Format) | The TOON queue the reviewer sends and how each field maps to an edit.      |
+| [Troubleshooting](Troubleshooting)     | Server, browser, port, and offline issues, with their fixes.               |
+| [FAQ](FAQ)                             | Conceptual questions and design rationale.                                 |
+| [Architecture](Architecture)           | How it works at runtime: the technology stack and how information travels. |
 
 ## The command at a glance
 
