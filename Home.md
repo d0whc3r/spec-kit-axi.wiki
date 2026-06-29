@@ -8,25 +8,25 @@ truth, and the reviewer's notes never leave the machine.
 
 ## Start here
 
-| Page                                      | When to read                                                          |
-| ----------------------------------------- | --------------------------------------------------------------------- |
-| [Getting Started](Getting-Started)     | First install, zero to your first browser review in five minutes.     |
-| [Commands](Commands)                   | Deep reference for `/speckit.axi` and the review server it drives.    |
-| [Workflow](Workflow)                   | How a review flows: feature resolution, the annotate and apply loop.  |
-| [Examples](Examples)                   | A worked review session: a queue of notes and the edits it produces.  |
-| [Annotation Format](Annotation-Format) | The TOON queue the reviewer sends and how each field maps to an edit. |
-| [Troubleshooting](Troubleshooting)     | Server, browser, port, and offline issues, with their fixes.          |
-| [FAQ](FAQ)                             | Conceptual questions and design rationale.                            |
-| [Architecture](Architecture)           | How the command and the local review server work when you run them.   |
+| Page                                      | When to read                                                              |
+| ----------------------------------------- | ------------------------------------------------------------------------- |
+| [Getting Started](Getting-Started)     | First install, zero to your first browser review in five minutes.         |
+| [Commands](Commands)                   | Deep reference for `/speckit.axi.review` and the review server it drives. |
+| [Workflow](Workflow)                   | How a review flows: feature resolution, the annotate and apply loop.      |
+| [Examples](Examples)                   | A worked review session: a queue of notes and the edits it produces.      |
+| [Annotation Format](Annotation-Format) | The TOON queue the reviewer sends and how each field maps to an edit.     |
+| [Troubleshooting](Troubleshooting)     | Server, browser, port, and offline issues, with their fixes.              |
+| [FAQ](FAQ)                             | Conceptual questions and design rationale.                                |
+| [Architecture](Architecture)           | How the command and the local review server work when you run them.       |
 
 ## The command at a glance
 
-| Command        | What it does                                                                                     |
-| -------------- | ------------------------------------------------------------------------------------------------ |
-| `/speckit.axi` | Open a feature's markdown in a browser review surface, collect annotations, and apply the notes. |
+| Command               | What it does                                                                                     |
+| --------------------- | ------------------------------------------------------------------------------------------------ |
+| `/speckit.axi.review` | Open a feature's markdown in a browser review surface, collect annotations, and apply the notes. |
 
-`/speckit.axi` takes an optional feature directory, for example
-`/speckit.axi specs/001-my-feature`. Without one, the agent resolves the
+`/speckit.axi.review` takes an optional feature directory, for example
+`/speckit.axi.review specs/001-my-feature`. Without one, the agent resolves the
 feature from your git branch or the most recent `specs/*` directory. The
 command does not generate a new file; it edits the feature's existing markdown
 in place.
